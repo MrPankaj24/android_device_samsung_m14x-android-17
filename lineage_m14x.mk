@@ -14,6 +14,12 @@
 # limitations under the License.
 #
 
+# Evolution X build flags
+EVO_BUILD_TYPE := Unofficial
+WITH_GMS := true
+TARGET_HAS_UDFPS := false
+TARGET_ENABLE_BLUR := true
+
 # Inherit device configuration
 $(call inherit-product, device/samsung/m14x/device.mk)
 
