@@ -79,6 +79,7 @@ PRODUCT_COPY_FILES += \
 # Overlays
 PRODUCT_PACKAGES += \
     FrameworkResOverlayDevice \
+    UpdaterOverlayDevice \
     WifiOverlayDevice
 
 # Soong namespaces
