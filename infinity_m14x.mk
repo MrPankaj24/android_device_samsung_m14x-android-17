@@ -14,11 +14,16 @@
 # limitations under the License.
 #
 
+# Infinity X build flags
+INFINITY_MAINTAINER := MrPankaj24
+TARGET_HAS_UDFPS := false
+WITH_GAPPS := true
+
 # Inherit device configuration
 $(call inherit-product, device/samsung/m14x/device.mk)
 
 # Device identifier. This must come after all inclusions
-PRODUCT_NAME := lineage_m14x
+PRODUCT_NAME := infinity_m14x
 PRODUCT_DEVICE := m14x
 PRODUCT_BRAND := samsung
 PRODUCT_MODEL := SM-M146B
