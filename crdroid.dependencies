@@ -7,12 +7,12 @@
   {
     "repository": "MrPankaj24/android_vendor_samsung_m14x-android-17",
     "target_path": "vendor/samsung/m14x",
-    "branch": "lineage-24.0"
+    "branch": "binary_g"
   },
   {
     "repository": "MrPankaj24/android_vendor_samsung_s5e8535-common-android-17",
     "target_path": "vendor/samsung/s5e8535-common",
-    "branch": "lineage-24.0"
+    "branch": "binary_g"
   },
   {
     "repository": "devhunter1/android_kernel_samsung_s5e8535",
